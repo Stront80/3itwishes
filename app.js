@@ -37,7 +37,7 @@ if (year) year.textContent = new Date().getFullYear();
  * Настройки интеграции Formspree.
  * Этот публичный endpoint предназначен для приёма отправок формы.
  */
-const FORMSPREE_ENDPOINT = 'https://formspree.io/f/myeedlnv';
+const FORMSPREE_ENDPOINT = 'https://formspree.io/f/xdegqvjr';
 
 const form = document.querySelector('#application-form');
 
