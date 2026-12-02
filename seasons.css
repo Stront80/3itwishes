@@ -177,5 +177,17 @@ input::placeholder,textarea::placeholder {color:var(--muted)}
 .game-tools button,.game-movement button {background:var(--surface);color:var(--ink);border-color:var(--muted);border-radius:8px}
 .game-tools button:hover:not(:disabled),.game-movement button:hover {background:var(--accent-soft);color:var(--ink)}
 .game-tools button[aria-pressed=true]:hover {background:var(--accent-hover);color:var(--on-accent)}
-.tech-art-image {position:relative;z-index:1;width:min(94%,560px);height:auto;filter:drop-shadow(0 16px 24px color-mix(in srgb,var(--ink) 12%,transparent))}
-.wish-art .art-caption {z-index:2}
+/* The supplied dark illustration sits in its own card across all four themes. */
+.wish-art {
+  display:grid;grid-template-columns:minmax(0,1fr);align-content:center;
+  height:auto;aspect-ratio:auto;border-radius:clamp(16px,2.4vw,28px);
+  background:#111113;overflow:hidden;
+}
+.wish-art:before,.wish-art:after {display:none}
+.tech-art-image {
+  display:block;width:118%;max-width:none;height:auto;margin:-2.5% -9% -3.5%;
+}
+.wish-art .art-caption {
+  position:static;transform:none;padding:0 12px clamp(14px,2vw,22px);
+  color:#e4e6ed;text-align:center;line-height:1.35;
+}
